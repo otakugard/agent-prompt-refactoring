@@ -1,0 +1,20 @@
+{
+  "name": "agent-prompt-refactoring",
+  "interface": {
+    "displayName": "Agent Prompt Refactoring"
+  },
+  "plugins": [
+    {
+      "name": "agent-prompt-refactoring",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
