@@ -4,7 +4,7 @@
 
 Refactor agent prompts without behavior drift.
 
-A skill by **Otakugard** for agent prompts, system prompts, `AGENTS.md`, shared rule bases, skills, and standard operating procedures.
+A skill for agent prompts, system prompts, `AGENTS.md`, shared rule bases, skills, and standard operating procedures.
 
 ## Workflow
 
