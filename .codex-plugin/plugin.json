@@ -21,6 +21,7 @@
     "shortDescription": "Refactor prompts safely",
     "longDescription": "Refactor agent prompts, shared rules, skills, and SOPs while preserving behavior. Follow five steps: read, classify, rewrite, audit, and verify.",
     "developerName": "Otakugard",
+    "websiteURL": "https://github.com/otakugard/agent-prompt-refactoring",
     "category": "Developer Tools",
     "capabilities": [
       "Prompt refactoring",
