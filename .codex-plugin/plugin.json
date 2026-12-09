@@ -1,6 +1,6 @@
 {
   "name": "agent-prompt-refactoring",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Refactor agent prompts without behavior drift.",
   "author": {
     "name": "Otakugard"
@@ -30,6 +30,11 @@
     ],
     "brandColor": "#7828CA",
     "composerIcon": "./assets/icon.webp",
-    "logo": "./assets/icon.webp"
+    "logo": "./assets/icon.webp",
+    "defaultPrompt": [
+      "Refactor AGENTS.md without behavior drift. Preserve permissions and verification gates.",
+      "Compress this agent prompt. Merge duplicate rules and preserve canonical ownership.",
+      "Audit this prompt revision for behavior parity, permission order, and recovery paths."
+    ]
   }
 }
